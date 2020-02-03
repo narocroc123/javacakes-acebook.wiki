@@ -16,7 +16,8 @@
 * Solo work on features
 * Reach out to team if there’s any blocking
 * Have fun and enjoy the project, and eat lots of snacks!
-* Individual Objectives
+
+### Individual Objectives
 * Develop a functioning application using Java
 * Gain more experience using GitHub for team projects
 * Continue to develop effective team working skills
