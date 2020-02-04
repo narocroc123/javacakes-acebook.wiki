@@ -6,3 +6,6 @@ Spark sticks quite closely to its blueprint, Sinatra, a framework developed for 
 
 ## A link to Spark tutorial
 https://www.learnhowtoprogram.com/java/web-applications-with-java/introduction-to-spark-33347b2b-025f-432f-9eeb-800dca2554e6
+
+### Some Spark documentation
+http://sparkjava.com/documentation#response
