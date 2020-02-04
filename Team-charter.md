@@ -15,6 +15,7 @@
 * Coming together as a three for integration and debugging
 * Solo work on features
 * Reach out to team if there’s any blocking
+* Learn how to use APIs in Java
 * Have fun and enjoy the project, and eat lots of snacks!
 
 ### Individual Objectives
