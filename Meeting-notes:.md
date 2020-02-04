@@ -1,4 +1,4 @@
-## Monday afternoon catch up notes:
+## 3 Feb: Monday afternoon catch up notes:
 * we decided to experiment with both spark and spring boot before taking the final decision
 * we will start with some exercises to get a better understanding and then re-evaluate
 * we decided to start with spark track
