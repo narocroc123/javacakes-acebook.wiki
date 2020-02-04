@@ -9,6 +9,7 @@
 `Map<String, Object> stringKeyFlexibleValue = new HashMap<String, Object>();`
 
 * New HashMap is created with the 'new' constructor
-* Content to HashMap is added with the '.put(key, value)' -method with the key and value included as arguments. First argument is the key and the second argument is the value
-* '.get(key)' -method is used to access the value corresponding to the key passed as an argument
-* 
+* Map is the parent class of HashMap. Therefore by declaring HashMap as the broader Map class but defining it as the more specific HashMap allows more flexibility later in case we need to transform the hashMap. 
+* Content to HashMap is added with the `.put(key, value)` -method with the key and value included as arguments. First argument is the key and the second argument is the value
+* `.get(key)` -method is used to access the value corresponding to the key passed as an argument
+* There are lots of built in methods for HashMaps, including .keySet() (returns all keys), .values() (retuns all values), .containsKey("fish") (checks whether key exists), same for a value, for loop...
