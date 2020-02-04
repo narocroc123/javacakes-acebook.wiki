@@ -11,3 +11,5 @@
 * content is added with '.add(contentToBeAdded)' -method  with the content to be added included as a argument
 * indexes start from 0 like with Arrays
 * elements are accessed with '.get(0)' -method, with the index of the item to be accessed included as an argument
+
+see also: https://www.geeksforgeeks.org/array-vs-arraylist-in-java/
