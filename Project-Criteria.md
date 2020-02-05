@@ -18,12 +18,12 @@
 
 ### **Quality of work**
 
-- [ ]  Commit messages are clear and composed of:
-    - [ ]  a single line describing the changes made.
-    - [ ]  a description of the problem it solves, with reference to the user.
-- [ ]  The Linter passes on all commits.
-- [ ]  All commits have a low complexity score.
-- [ ]  All pull requests are peer reviewed.
+- Commit messages are clear and composed of:
+    - a single line describing the changes made.
+    - a description of the problem it solves, with reference to the user.
+- The Linter passes on all commits.
+- All commits have a low complexity score.
+- All pull requests are peer reviewed.
 
 ### **Documentation**
 
