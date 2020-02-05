@@ -17,3 +17,11 @@
 * Thu-Mon: MVP (user stories under "to do" column)
 * Tue-Wed: implement additional functionality ("tasks" column)
 * Thu-Fri: Integration and live testing 
+
+## 5 Feb morning stand up notes
+* we agreed to do spark and velocity learning tutorials this morning
+* we agreed to design databases this afternoon (posts, users, comments)
+* start development of acebook afterwards
+* Laura will start with sign up/sign in user stories
+* Fergus will start with posting a message and viewing posts user stories
+* Masha will investigate velocity
