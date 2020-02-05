@@ -9,3 +9,6 @@ https://www.learnhowtoprogram.com/java/web-applications-with-java/introduction-t
 
 ### Some Spark documentation
 http://sparkjava.com/documentation#response
+
+### Despegar - Spark-testing library 
+https://github.com/despegar/spark-test
