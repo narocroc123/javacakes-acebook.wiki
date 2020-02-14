@@ -11,10 +11,10 @@
 > 3. Continue to develop effective team working skills
 > 4. Learn more about agile methodologies - sprints etc.
 * Using Github Wiki and Slack channel to save reference materials and share knowledge
-### Week 1, 1-3 days: 
+### Week 1: days 1-3: 
 * Familiarise ourselves with Java - Codecademy, W3Schools, Makers' tutorials etc. 
 * Following the steps to set up the environment, "hello world", test-driving FizzBuzz etc.
-### Week 1, 3-5 days: 
+### Week 1: days 3-5: 
 * Starting to learn on the project (focusing on aspects we will need to complete it)
 * Investigating and trying to understand a provided Acebook template in Spark
 * Learning a new IDE (IntelliJ)
