@@ -23,5 +23,20 @@
 * Researching to solve project-specific problems relating to the framework and tools (IntelliJ, Spark, JUnit, Velocity, PostgreSQL)
 * Practicing and developing previously-acquired skills (debugging, writing feature and unit tests, refactoring, trying to adhere to good practices the best we can...)
 
+## Challenges
+- Compiling Java using Intellij to run the app and test
+- Testing
+  - Unit with Junit and additional plugins
+  - Running feature tests with rpsec and capybara
+- Using the provided Java Spark template caused some setup issues
+- Learnt so much, difficult to remember it all
+- Database setup and migration using Flyway
+- Deploying with Heroku
+- Time taken learning Java meant we should implement as many feature as planned
 
-## Challenges and ways to improve
+## Overcoming Challenges
+- Using GitHub projects to track outstanding tasks
+- Knowledge sharing using the slack channel and wiki feature on GitHub
+- Daily stand ups to knowledge share, assign tasks and discuss any issues
+- We agreed when writing our team charter that we should work on features individually, but if any of us were blocked we would come together to resolve the issues
+- Reaching out to tutors if we should resolve issues together
