@@ -6,10 +6,10 @@
 
 ### Overall approach:
 * Setting up learning objectives in the Team Charter 
-> * Develop a functioning application using Java
-> * Gain more experience using GitHub for team projects
-> * Continue to develop effective team working skills
-> * Learn more about agile methodologies - sprints etc.
+> 1. Develop a functioning application using Java
+> 2. Gain more experience using GitHub for team projects
+> 3. Continue to develop effective team working skills
+> 4. Learn more about agile methodologies - sprints etc.
 * Using Github Wiki and Slack channel to save reference materials and share knowledge
 ### 1-3 days: 
 * Familiarise ourselves with Java - Codecademy, W3Schools, Makers' tutorials etc. 
