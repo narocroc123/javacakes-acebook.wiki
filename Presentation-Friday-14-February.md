@@ -1,7 +1,5 @@
 # Javacakes Acebook
 
-## Demo
-
 ## Learning journey
 
 ### Overall approach:
@@ -31,9 +29,9 @@
   - Running feature tests with rpsec and capybara
 - Using the provided Java Spark template caused some setup issues
 - Databases
-   - Setup and migration using Flyway, and running queries with Sql2o
+   - Setup and migration using Flyway
+   - Running queries with Sql2o
 - Deploying with Heroku
-- Time taken learning Java meant we should implement as many feature as planned
 
 ## Overcoming Challenges
 - Using GitHub projects to track outstanding tasks
