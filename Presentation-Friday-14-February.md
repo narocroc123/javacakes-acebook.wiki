@@ -15,7 +15,7 @@
 * Familiarise ourselves with Java - Codecademy, W3Schools, Makers' and other tutorials etc. 
 * Following the steps to set up the environment, "hello world", test-driving FizzBuzz etc.
 ### Week 1, days 3-5: 
-* Starting to learn on the project (focusing on aspects we will need to complete it)
+* Starting to learn on the project (focusing on Java aspects we will need to complete it)
 * Investigating and trying to understand a provided Acebook template in Spark
 * Learning a new IDE (IntelliJ)
 * Trying to write our own unit tests, methods and classes
