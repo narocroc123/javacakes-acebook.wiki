@@ -39,3 +39,10 @@
 - Daily stand ups to knowledge share, assign tasks and discuss any issues
 - We agreed when writing our team charter that we should work on features individually, but if any of us were blocked we would come together to resolve the issues
 - Reaching out to tutors if we should resolve issues together
+
+## Plan for next time
+- Start a project from scratch
+   - Maybe using Spring Boot instead of Spark
+- Deploy Heroku early on
+- Use alternative HTML templating engine, such as Handlebar
+- Focus more on Java APIs
