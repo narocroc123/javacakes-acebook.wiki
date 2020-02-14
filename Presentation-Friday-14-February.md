@@ -44,5 +44,5 @@
 - Start a project from scratch
    - Maybe using Spring Boot instead of Spark
 - Deploy Heroku early on
-- Use alternative HTML templating engine, such as Handlebar
+- Use alternative HTML templating engine, such as Handlebars
 - Focus more on Java APIs
