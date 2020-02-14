@@ -12,7 +12,7 @@
 > 4. Learn more about agile methodologies - sprints etc.
 * Using Github Wiki and Slack channel to save reference materials and share knowledge
 ### Week 1, days 1-3: 
-* Familiarise ourselves with Java - Codecademy, W3Schools, Makers' tutorials etc. 
+* Familiarise ourselves with Java - Codecademy, W3Schools, Makers' and other tutorials etc. 
 * Following the steps to set up the environment, "hello world", test-driving FizzBuzz etc.
 ### Week 1, days 3-5: 
 * Starting to learn on the project (focusing on aspects we will need to complete it)
@@ -21,6 +21,7 @@
 * Trying to write our own unit tests, methods and classes
 ### Week 2:
 * Researching to solve project-specific problems relating to the framework and tools (IntelliJ, Spark, JUnit, Velocity, PostgreSQL)
+* Referring to previous projects in Ruby and JavaScript to follow methodologies
 * Practicing and developing previously-acquired skills (debugging, writing feature and unit tests, refactoring, trying to adhere to good practices the best we can...)
 
 ## Challenges
