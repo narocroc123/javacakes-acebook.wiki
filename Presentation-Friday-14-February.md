@@ -27,11 +27,11 @@
 ## Challenges
 - Compiling Java using Intellij to run the app and test
 - Testing
-  - Unit with Junit and additional plugins
+  - Understanding how to write unit tests with Junit and additional plugins
   - Running feature tests with rpsec and capybara
 - Using the provided Java Spark template caused some setup issues
-- Learnt so much, difficult to remember it all
-- Database setup and migration using Flyway
+- Databases
+   - Setup and migration using Flyway, and running queries with Sql2o
 - Deploying with Heroku
 - Time taken learning Java meant we should implement as many feature as planned
 
